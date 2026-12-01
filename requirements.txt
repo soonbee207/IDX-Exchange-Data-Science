@@ -1,0 +1,17 @@
+pandas
+matplotlib
+jupyter
+nbformat
+nbclient
+ipykernel
+scikit-learn
+joblib
+geopandas
+pyogrio
+xgboost
+lightgbm
+streamlit
+pydeck
+requests
+folium
+streamlit-folium
