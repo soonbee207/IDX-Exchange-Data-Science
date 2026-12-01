@@ -229,6 +229,10 @@ IDX_private_data/
 *.xlsx
 *.xls
 
+# Public aggregate model results (no property-level records)
+!results/
+!results/*.csv
+
 # Credentials
 .env.*
 credentials*

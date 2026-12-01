@@ -1,0 +1,3 @@
+model,feature_configuration,folds,mean_cv_r2,mean_cv_mae_usd,mean_cv_mape_pct,mean_cv_mdape_pct
+XGBoost,Baseline + BedBathRatio + school districts + HOA + flooring,5,0.9020,141771,10.93,7.40
+LightGBM,Baseline + BedBathRatio + school districts + HOA + flooring,5,0.8737,164478,12.67,8.78

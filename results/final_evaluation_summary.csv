@@ -1,0 +1,3 @@
+evaluation_role,training_period,evaluation_month,count,model,feature_configuration,r2,mae_usd,rmse_usd,mape_pct,mdape_pct
+march_validation,2024-09 to 2026-02,2026-03,11421,XGBoost tuned,Baseline + BedBathRatio + school districts + HOA + flooring,0.905273,143353.354776,292130.804376,10.662606,7.455388
+corrected_retrospective_holdout,2024-09 to 2026-03,2026-04,12349,XGBoost tuned,Baseline + BedBathRatio + school districts + HOA + flooring,0.902395,150915.303414,308096.526531,10.874922,7.541664
